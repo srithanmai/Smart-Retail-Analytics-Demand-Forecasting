@@ -1,8 +1,8 @@
-# Smart Retail Analytics & Demand Forecasting System
+Smart Retail Analytics & Demand Forecasting System
 
 ## Project Overview
 
-The **Smart Retail Analytics & Demand Forecasting System** is a machine learning project designed to analyze historical retail sales data and predict product demand.
+The Smart Retail Analytics & Demand Forecasting Systemis a machine learning project designed to analyze historical retail sales data and predict product demand.
 
 The project uses the Online Retail II dataset to explore sales patterns, prepare product-level demand data, train a Random Forest regression model, and visualize retail demand through an interactive Streamlit dashboard.
 
@@ -161,5 +161,11 @@ MSc Data and Knowledge Engineering Student
 Otto von Guericke University Magdeburg, Germany
 
 ---
+## Live Demo
+
+Try the deployed application here:
+
+[Smart Retail Analytics & Demand Forecasting](https://smart-retail-analytics-demand-forecasting-exak5sgignzn6f5ubour.streamlit.app/)  
+
 
 *This project was developed as a practical application of data analytics, machine learning, and interactive data visualization.*
